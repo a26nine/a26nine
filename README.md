@@ -1,11 +1,11 @@
 ### 📗 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Solana Privacy Rings: How Solana Verifies a Payment Without Seeing the Asset or Amount](https://blog.a26nine.dev/solana-privacy-rings-how-solana-verifies-a-payment-without-seeing-the-asset-or-amount)
+- [Solana&#39;s Move from 1,232 to 4,096-Byte Transactions](https://blog.a26nine.dev/solanas-move-from-1-232-to-4-096-byte-transactions)
+- [Monad&#39;s Move from Storage Slots to Pages](https://blog.a26nine.dev/monads-move-from-storage-slots-to-pages)
+- [Solana&#39;s Road from 400ms to 200ms Slots](https://blog.a26nine.dev/solanas-road-from-400ms-to-200ms-slots)
 - [HTTP Has a New Method: Let&#39;s Try QUERY](https://blog.a26nine.dev/http-has-a-new-method-lets-try-query)
-- [QuickNode: The Quickest Solana Node Provider](https://blog.a26nine.dev/quicknode-the-quickest-solana-node-provider)
-- [Justifying Quick in QuickNode: A Response Time Comparison of Blockchain Node Providers](https://blog.a26nine.dev/justifying-quick-in-quicknode)
-- [Build Ethereum Address Explorer using QuickNode](https://blog.a26nine.dev/build-ethereum-address-explorer-using-quicknode)
-- [Address Lookup Tables and Versioned Transactions on Solana](https://blog.a26nine.dev/address-lookup-tables-and-versioned-transactions-on-solana)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🧵 Latest Twitter Threads
