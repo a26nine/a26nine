@@ -1,11 +1,11 @@
 ### 📗 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Your Wallet Is Leaking Data Before You Even Send a Transaction](https://blog.a26nine.dev/your-wallet-is-leaking-data-before-you-even-send-a-transaction)
 - [Solana Privacy Rings: How Solana Verifies a Payment Without Seeing the Asset or Amount](https://blog.a26nine.dev/solana-privacy-rings-how-solana-verifies-a-payment-without-seeing-the-asset-or-amount)
 - [Solana&#39;s Move from 1,232 to 4,096-Byte Transactions](https://blog.a26nine.dev/solanas-move-from-1-232-to-4-096-byte-transactions)
 - [Monad&#39;s Move from Storage Slots to Pages](https://blog.a26nine.dev/monads-move-from-storage-slots-to-pages)
 - [Solana&#39;s Road from 400ms to 200ms Slots](https://blog.a26nine.dev/solanas-road-from-400ms-to-200ms-slots)
-- [HTTP Has a New Method: Let&#39;s Try QUERY](https://blog.a26nine.dev/http-has-a-new-method-lets-try-query)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🧵 Latest Twitter Threads
